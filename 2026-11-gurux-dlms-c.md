@@ -12,11 +12,11 @@ which contains the fix but does not change any of the affected code itself.
 
 | # | CVE | Function | Type | CVSS 3.1 |
 |---|---|---|---|---|
-| 1 | Requested from MITRE | `cosem_setPushSetup()` | Heap buffer over-read and out-of-bounds write | 7.5 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H` |
-| 2 | Requested from MITRE | `cosem_copyIP6Address()` | Heap buffer overflow | 9.1 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H` |
-| 3 | Requested from MITRE | `apdu_parsePDU()` | Out-of-bounds write inside the settings structure | 9.1 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H` |
+| 1 | [CVE-2026-155632](https://www.cve.org/CVERecord?id=CVE-2026-155632) | `cosem_setPushSetup()` | Heap buffer over-read and out-of-bounds write | 7.5 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H` |
+| 2 | [CVE-2026-155634](https://www.cve.org/CVERecord?id=CVE-2026-155634) | `cosem_copyIP6Address()` | Heap buffer overflow | 9.1 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H` |
+| 3 | [CVE-2026-155680](https://www.cve.org/CVERecord?id=CVE-2026-155680) | `apdu_parsePDU()` | Out-of-bounds write inside the settings structure | 9.1 `AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H` |
 
-CVE IDs have been requested from MITRE and will be added here when assigned. Code execution was not
+CVE IDs were assigned by VulnCheck and published on 2026-12-18; the record for #1 scores it 9.1. Code execution was not
 demonstrated for any of the three. The scores assume an unciphered deployment.
 
 ## 1. `cosem_setPushSetup()`: copy from the buffer struct instead of its data
@@ -98,6 +98,8 @@ exactly the expected range. The fixes in 9.0.2608.1701 were reviewed in source.
 | 2026-08-22 | Fixes reviewed by the reporter |
 | 2026-11-11 | CVE IDs requested from MITRE (Gurux is not a CNA) |
 | 2026-11-11 | This advisory published |
+| 2026-12-17 | CVE requests moved from MITRE to VulnCheck |
+| 2026-12-18 | CVE-2026-155632, CVE-2026-155634 and CVE-2026-155680 published by VulnCheck |
 
 ## Credit
 

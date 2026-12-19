@@ -10,11 +10,11 @@ If you use the `lcr` module, update to 6.1.6 or 6.0.9 or later.
 
 | CVE | Function | Type | CVSS 3.1 |
 |---|---|---|---|
-| Requested | `ki_load_gws_furi()` (`load_gws()`) | Stack out-of-bounds write (CWE-787) | 5.9 `AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H` |
+| [CVE-2026-155679](https://www.cve.org/CVERecord?id=CVE-2026-155679) | `ki_load_gws_furi()` (`load_gws()`) | Stack out-of-bounds write (CWE-787) | 5.9 `AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H` |
 
 I reported this privately to the Kamailio security team on 2026-10-11, and they fixed it on 2026-11-04.
-They decided not to request a CVE, so I have asked another CNA for one. The ID will be added here when
-it is assigned.
+They decided not to request a CVE, so I asked VulnCheck for one, which assigned CVE-2026-155679
+(published 2026-12-18; its record scores it 7.5).
 
 ## The bug
 
@@ -58,3 +58,4 @@ using a fixed 129-entry stack array.
 - 2026-11-25: 6.1.6 released
 - 2026-11-30: 6.0.9 released
 - 2026-12-17: this write-up published; CVE requested
+- 2026-12-18: CVE-2026-155679 published
